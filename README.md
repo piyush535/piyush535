@@ -26,15 +26,7 @@ An AI-powered chatbot application built to provide an intelligent conversational
 
 🔗 [Live Demo](https://sigmagpt-chatbot-app.vercel.app)
 
-### 2. Pro Connect – LinkedIn Clone
-A social networking application inspired by LinkedIn.
-
-- Built using JavaScript and modern web technologies.
-- Focused on creating a professional networking experience.
-
-🔗 [View Repository](https://github.com/piyush535/pro-connect-linkedin-clone)
-
-### 3. Zerodha Clone
+### 2. Zerodha Clone
 A frontend project inspired by the Zerodha trading platform.
 
 - Recreated the platform's user interface.
@@ -42,7 +34,7 @@ A frontend project inspired by the Zerodha trading platform.
 
 🔗 [View Repository](https://github.com/piyush535/zerodha-clone)
 
-### 4. Netflix Dataset Analysis
+### 3. Netflix Dataset Analysis
 A data analysis project exploring the Netflix dataset using Python.
 
 - Data analysis and exploration
@@ -50,11 +42,6 @@ A data analysis project exploring the Netflix dataset using Python.
 - Extracting insights from datasets
 
 🔗 [View Repository](https://github.com/piyush535/netflix-dataset-miniproject)
-
-### 5. Zoom Clone
-A web application inspired by Zoom's video conferencing platform.
-
-🔗 [View Repository](https://github.com/piyush535/zoom-clone)
 
 ---
 
@@ -105,8 +92,8 @@ A web application inspired by Zoom's video conferencing platform.
 I'm always open to connecting with developers, exploring opportunities and collaborating on interesting projects.
 
 - 💻 GitHub: [@piyush535](https://github.com/piyush535)
-- 🌐 Explore my projects: [GitHub Repositories](https://github.com/piyush535?tab=repositories)
-- 🚀 SigmaGPT: [Live Application](https://sigmagpt-chatbot-app.vercel.app)
+- 📸 Instagram: [Connect with me](https://www.instagram.com/ipyush_57/)
+- 𝕏 X(Twitter): [Follow me](https://x.com/ImPN_57)
 
 ---
 
